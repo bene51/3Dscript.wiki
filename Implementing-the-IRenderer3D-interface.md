@@ -1,12 +1,12 @@
 The `IRenderer3D` interface defines the following methods:
-```
+```java
 public RenderingState getRenderingState();
 public ImageProcessor render(RenderingState kf);
 public ImagePlus getImage();
 ```
 
 An implementing class typically keeps references to the input image stack, to the 3rd party rendering engine and to a `RenderingState` object:
-```
+```java
 private ExtRenderingState rs;
 private ImagePlus input;
 // private final ThridPartyRenderer renderer;
@@ -37,7 +37,7 @@ public ExtRenderer(ImagePlus input) {
 ```
 
 The most important method is `render()`: It uses the 3rd party rendering engine to produce an output image:
-```
+```java
 public ImageProcessor render(RenderingState rs) {
 	double brightness = rs.getNonchannelProperty(
 				ExtRenderingState.BRIGHTNESS);
