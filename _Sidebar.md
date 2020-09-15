@@ -1,4 +1,4 @@
-[[Home]]
+[[Manual]]
 
 1. [[Preparations and start]]
 2. [[Making adjustments]]
