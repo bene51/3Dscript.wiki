@@ -20,4 +20,5 @@ Where c is the output intensity of a ray (i.e. pixel), &alpha; is its output opa
 Independent transparency mode applies these formulas separately for each channel, combined transparency mode uses sums up the values of &alpha;<sub>i</sub> across all channels before advancing to the next ray sample.
 
 Here is a comparison of the different rendering algorithms (left: independent transparency, middle: combined transparency, right: maximum intensity projection; contrast settings have been adjusted to the corresponding algorithm):
+
 ![](images/wiki-3Dscript-rendering-modes.png)
