@@ -19,3 +19,10 @@
  * [[Adding a full rotation]]
  * [[Dynamic zoom using a macro]]
  * [[A rotating scroll-through]]
+
+5. [[Writing extensions]]
+ * [[Extending the RenderingState class]]
+ * [[Implementing the IRenderer3D interface]]
+ * [[Defining keywords for the animation]]
+ * [[Implementing a keyword factory class]]
+ * [[Writing the entry point]]
