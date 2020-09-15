@@ -1,4 +1,4 @@
-# Welcome to the 3Dscript wiki!
+# 3Dscript manual
 
 This is the main place for 3Dscript's user documentation.
 
