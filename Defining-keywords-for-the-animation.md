@@ -1,5 +1,5 @@
 This is typically done by creating a Java enum that implements the `Keyword` interface. The `Keyword` interface defines the following methods:
-```
+```java
 public interface Keyword {
 
 	/**
@@ -37,7 +37,7 @@ This may seem overly complicated at first glance, but most of these functions ma
 
 ## Basic example
 The most basic version for the example above would look like this:
-```
+```java
 public enum ExtKeyword implements Keyword {
 
 	BRIGHTNESS("brightness", ExtRenderingState.BRIGHTNESS);
@@ -90,7 +90,7 @@ From frame 0 to frame 180 change brightness to
 
 ## Automatically adding a placeholder for the expected value
 To further auto-complete (and add a descriptive placeholder for the value that should be entered), the `getAutocompletionDescriptions()` must return a meaningful value:
-```
+```java
 public enum ExtKeyword implements Keyword {
 
 	BRIGHTNESS("brightness", 
@@ -125,7 +125,7 @@ From frame 0 to frame 180 change brightness to <0..1>
 
 ## Pre-defined values
 Sometimes, a rendering property allows only discrete values, or they are just more convenient. In the example here, we can introduce 3 pre-defined values for brightness: dark (with a value of 0.3), normal (with a value of 0.5) and bright (with a value of 1). To do so, `getReplacementMap()` must return a meaningful value:
-```
+```java
 public enum ExtKeyword implements Keyword {
 
 	BRIGHTNESS("brightness",
@@ -173,7 +173,7 @@ This is what auto-completion provides now:
 
 ## Keywords that change multiple rendering properties
 Assume we have another rendering property, an object color. Starting from the beginning, we would add these lines to the class that extends `RenderingState` (I’m omitting other code adjustments in this class which are straightforward):
-```
+```java
 public static final int COLOR_RED   = 1;
 public static final int COLOR_GREEN = 2;
 public static final int COLOR_BLUE  = 3;
@@ -181,7 +181,7 @@ public static final int COLOR_BLUE  = 3;
 
 Of course we also need to adjust the class implementing the `IRenderer3D` interface, which I will also skip here.
 We want now to introduce a keyword `color` which changes the red, green and blue component simultaneously. To do so, we need to specify multiple `RenderingState` properties in the keyword constructor
-```
+```java
 ...
 COLOR("color", null, null,
 		ExtRenderingState.COLOR_RED,
@@ -195,7 +195,7 @@ which allows us to write in the animation text
 From frame 0 to frame 180 change color to (255, 0, 0).
 ```
 Of course it also makes sense here to add value descriptions and pre-defined colors:
-```
+```java
 COLOR("color",
 	new String[] {"<r>", "<g>", "<b>"},
 	makeColorReplacementMap(),
