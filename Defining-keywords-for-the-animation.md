@@ -168,7 +168,7 @@ public enum ExtKeyword implements Keyword {
 ```
 
 This is what auto-completion provides now:
-[]
+![](images/3Dscript-wiki-extensions1.png)
  
 
 ## Keywords that change multiple rendering properties
