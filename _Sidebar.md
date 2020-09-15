@@ -11,3 +11,4 @@
 
 3. [[Create animations]]
  * [[Creating a simple rotation]]
+ * [[Exporting movies]]
