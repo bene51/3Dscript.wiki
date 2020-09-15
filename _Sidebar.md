@@ -13,3 +13,4 @@
  * [[Creating a simple rotation]]
  * [[Exporting movies]]
  * [[The animation language]]
+ * [[Example - step by step]]
