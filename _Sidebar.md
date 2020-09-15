@@ -15,7 +15,7 @@
  * [[The animation language]]
 
 4. [[Example - step by step]]
- * [[Step 1: Find a nice starting transformation]]
- * [[Step 2: Adding a full rotation]]
- * [[Step 3: Dynamic zooming using a macro]]
- * [[Step 4: A rotating scroll-through]]
+ * [[Find a starting transformation]]
+ * [[Adding a full rotation]]
+ * [[Dynamic zoom using a macro]]
+ * [[A rotating scroll-through]]
