@@ -10,4 +10,4 @@
  * [[Output]]
 
 3. [[Create animations]]
- * [[Create a simple rotation]]
+ * [[Creating a simple rotation]]
